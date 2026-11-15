@@ -1,0 +1,6 @@
+No public-use software licence has been selected.
+
+This repository does not grant a software licence beyond permissions provided
+by applicable law. Dataset licences remain separate and are governed by the
+original data providers. A software licence may be added by the rights holders
+in a future revision.

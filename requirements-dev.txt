@@ -1,0 +1,7 @@
+-e ./eurocrops_reliability
+pytest>=8
+scipy>=1.10
+joblib>=1.2
+matplotlib>=3.7
+pandas>=2.0
+Pillow>=9

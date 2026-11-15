@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0-code-release",
+  "input_data": {
+    "dataset": "EuroCropsML",
+    "version": "v7",
+    "zenodo_doi": "10.5281/zenodo.12168505",
+    "preprocess_archive": {
+      "release_name": "preprocess.zip",
+      "bytes": 1448468091,
+      "md5": "ae3fc29ec308f4b8e8f6542f825de936",
+      "sha256": "2926c0fdeed40d1d0ae460d1bf3d00ac2a87eb94b845a8b040d63ad1eb9ca898"
+    },
+    "split_archive": {
+      "bytes": 10595828,
+      "md5": "d2f3616672daae622ecf2ca15091f769",
+      "sha256": "ff8ef873647bad51481529053febeabd57c5d797a944548d93c225ea8371009a"
+    },
+    "latvia_source_split_sha256": "1cf3a41436ce5b057a6f64cca8a3bbb3f619a47ce143f971109664899c05c7b4",
+    "estonia_full_target_split_sha256": "6bb05d90feb3eaa4885feb8d7ff61b471a9f3984ffe13aae5d445df6d568553e"
+  },
+  "locked_source_checkpoint": {
+    "sha256": "916548e2caae9e1de2097dc05066b6fe99a1bea6dc5df1decf4eca2c2c42be58",
+    "source_classes": 103,
+    "source_history_epochs": 150
+  },
+  "historical_execution_environment": {
+    "python": "3.13.5",
+    "platform": "Linux 5.4.0-189-generic x86_64, glibc 2.31",
+    "numpy": "2.1.3",
+    "scikit_learn": "1.6.1",
+    "torch": "2.6.0+cu124",
+    "cuda_runtime": "12.4",
+    "cudnn": 90100,
+    "gpu_count": 8,
+    "gpu_model": "NVIDIA GeForce RTX 4080",
+    "gpu_memory_mib": 16376,
+    "nvidia_driver": "550.54.15"
+  },
+  "availability": {
+    "dataset": "Download EuroCropsML v7 separately from its original provider.",
+    "source_checkpoint": "Not included in this code-only repository.",
+    "locked_target_splits": "Not included in this code-only repository; do not substitute older local serializations.",
+    "figure_source_data": "Not included in this code-only repository.",
+    "source_pretraining": "Historical source-pretraining settings are not fully verified; exact target-stage reproduction requires the identified checkpoint."
+  }
+}

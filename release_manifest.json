@@ -1,0 +1,514 @@
+{
+  "prepared_on": "2026-11-15",
+  "scope": "Code-only snapshot, with standalone documentation and configurable launcher paths.",
+  "core_source_text_unchanged": true,
+  "excluded": [
+    "datasets",
+    "checkpoints",
+    "predictions",
+    "locked_split_archives",
+    "remote_operation_records",
+    "manuscript_drafts",
+    "author_workspace_tests"
+  ],
+  "local_verification": {
+    "analysis_tests": {
+      "passed": 78,
+      "skipped": 1
+    },
+    "training_tests": "Not run: PyTorch is not installed in the available local test environment.",
+    "python_syntax": "All included Python files parsed successfully."
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 36,
+      "sha256": "41c9067849395f502c4057e2f2c6cd3535457c33df7491a406335f7596989371"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 520,
+      "sha256": "3c528f9ef11b29232d56ba5f40d7389274973cba3c6fd9d63ccf0407e92798d1"
+    },
+    {
+      "path": "data_and_checkpoint_manifest.json",
+      "bytes": 1883,
+      "sha256": "8b9d89a83599ab12bac7f1fdcf8d30bdebfe11eef450630db698ae141d7c51d8"
+    },
+    {
+      "path": "docs/REPRODUCING.md",
+      "bytes": 3034,
+      "sha256": "ad13adf5a5cef38c69b2aece5a63e84fd7002a3c0e2ec95be13c603375d945da"
+    },
+    {
+      "path": "eurocrops_reliability/pyproject.toml",
+      "bytes": 428,
+      "sha256": "496a952ba23266f824016f21ac3b6f52683db86cf9c30c61fe389461164aa6cd",
+      "same_text_as_local_source": false,
+      "local_source_sha256": "6c057a94e5ee49f3f75e1274013eb47771135e6dd5738fb9b3e6f72e76bfd384"
+    },
+    {
+      "path": "eurocrops_reliability/README.md",
+      "bytes": 7243,
+      "sha256": "2262e196f4b0ac96d44d2ed305a9cb2f907d53620711f2a37014ef1446e10962",
+      "same_text_as_local_source": false,
+      "local_source_sha256": "ae989c14657d0231f7614b2588585872fc203733c96001f3c4d8c732d2f794dc"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/analyze_estonia_predictions.py",
+      "bytes": 14300,
+      "sha256": "b4b99e2d4ff1a3a684ff60633b6f66780cd50d1f3db9f17f17f3a109b1bfc6c3",
+      "same_text_as_local_source": false,
+      "local_source_sha256": "d13d3bf15f4307895282773d7f78191bfe5a3e702c21b414c0eb199370c0b468"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/audit_submission_package.py",
+      "bytes": 13539,
+      "sha256": "09811ca20d59c3f463e6de97a89a7e7c538d450f767e8b8fcddb84f6f679251b",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "09811ca20d59c3f463e6de97a89a7e7c538d450f767e8b8fcddb84f6f679251b"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/continue_strong_baselines_after_estonia.sh",
+      "bytes": 2565,
+      "sha256": "634db223b36b03c2cbddd8a0eb4721933eaff54a5e572d76dea1b9a1d5461855",
+      "same_text_as_local_source": false,
+      "local_source_sha256": "0301e4960a9198c5a4aebf4ac3d3f4ee9c13aac0fdbbba257daf24f1d422a551"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/create_matched_random_controls.py",
+      "bytes": 1596,
+      "sha256": "8cf9a2191344e2c7f6cbe3ea1959b36fbae6d6cb7982aac983edf7827c513aa8",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "8cf9a2191344e2c7f6cbe3ea1959b36fbae6d6cb7982aac983edf7827c513aa8"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/create_portugal_external_protocol.py",
+      "bytes": 3894,
+      "sha256": "7d26345c74da15132250636e422a8e85cc367dbc9fd11987ea7205f0305fd7d0",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "7d26345c74da15132250636e422a8e85cc367dbc9fd11987ea7205f0305fd7d0"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/export_manuscript_source_data.py",
+      "bytes": 21553,
+      "sha256": "be2c829f22ccbb20450203759785e8b907e118840d362cdb112f1d27cbfc7a8a",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "be2c829f22ccbb20450203759785e8b907e118840d362cdb112f1d27cbfc7a8a"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/render_strong_baseline_manuscript_tables.py",
+      "bytes": 10626,
+      "sha256": "a9f802c868c3028abfc9bf7ae7fb7ec0f50d8241127a8e9f30bbbead41b1a5ca",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "a9f802c868c3028abfc9bf7ae7fb7ec0f50d8241127a8e9f30bbbead41b1a5ca"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/run_batch16_method_confirm_1pct.sh",
+      "bytes": 3273,
+      "sha256": "93fa227c21c344e7fd3103662c4034e663514b2e4b83e727d0764232240a0092",
+      "same_text_as_local_source": false,
+      "local_source_sha256": "8e47d1e9b57174202c8d8298893e9381506f91bd4259421e17847465c005b767"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/run_budget_transfer_confirm_5p10p.sh",
+      "bytes": 4004,
+      "sha256": "23556c5d93940206ba7fdbac0f0294b05f40a2ad6e8bf52d9ee9b1bf563eb24d",
+      "same_text_as_local_source": false,
+      "local_source_sha256": "8568177f38b26ff2c5b5747243227f4ade42fe2cd3874ee759cab89251f74c33"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/run_dirpa_ce_pilot_1pct.sh",
+      "bytes": 2879,
+      "sha256": "438e5782d51c2ceccb2feee9965b3ecb5a1e473dab165f9fc0ce70fca46086ec",
+      "same_text_as_local_source": false,
+      "local_source_sha256": "15cbcd1b84bb3efc5dbff0d6764ec649ec2cb879cf394ca817b7baf7c51179b2"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/run_dirpa_fair_confirm_1pct.sh",
+      "bytes": 3119,
+      "sha256": "392c6ec7a8ef2da038673c7d56085f5a7ef2668d44bcab47a5578f9ff799efee",
+      "same_text_as_local_source": false,
+      "local_source_sha256": "0c598a3d2e38ef7288795f5015ec5d63ba0d636936e3229c81cce6ca18e2bd24"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/run_dirpa_weak_screen_1pct.sh",
+      "bytes": 3169,
+      "sha256": "c550b3ef9af76af3771ea7bf9ae843acadca3c86d530f268a7f5a7ffe27c2556",
+      "same_text_as_local_source": false,
+      "local_source_sha256": "f0bcf5017b9111675bb5015427bbc802d1162c1d10b98931e1f0ba34458caf44"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/run_estonia_ce_invsqrt_full_confirm_missing.sh",
+      "bytes": 4705,
+      "sha256": "2d62f2fe30dbf5114d41ce57090b72110e2c1e356306914a4d71aac2984164fd",
+      "same_text_as_local_source": false,
+      "local_source_sha256": "c7dbce2f29ac31aa6286f21497d8bb0934d32b682579552ac30ceae50792b1d3"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/run_estonia_matched_random_locked.sh",
+      "bytes": 4520,
+      "sha256": "20403b026b2d93d5ee44e52075e1ad98c98b032b8797c12594e44bfa05ebcb9b",
+      "same_text_as_local_source": false,
+      "local_source_sha256": "0dfd623282554caee2d7c56b609fc05b7ab07ee771ccf4d2bc631a421fc6b754"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/run_fixed200_pilot.sh",
+      "bytes": 2384,
+      "sha256": "e3506d4c7b854075ff1f110e4ab7cd88d0b209c270e7afd67608b0ed47c7d3bd",
+      "same_text_as_local_source": false,
+      "local_source_sha256": "ad78ad9cb03eda07143201d683bf2c50d414ebc870ecdad2460afed1e70394cc"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/run_portugal_external_locked.sh",
+      "bytes": 4507,
+      "sha256": "40c82cb521245f7d6c36dad77592626633a90505c0e3041020dd7d39d433a0ef",
+      "same_text_as_local_source": false,
+      "local_source_sha256": "2c75a80c4167e7fa6064b23a2fa02e437ce6de7eee95455195262e7e8ccb1b97"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/run_protocol_screen_1pct.sh",
+      "bytes": 2871,
+      "sha256": "b28fb2fd80b1cdc584996ba2f7c805f2dcac69ded9552ce0a7f21b0823ed15b0",
+      "same_text_as_local_source": false,
+      "local_source_sha256": "fe28c8b1e8344064d7f76b645ae5c70eb009346617c6b4d6b63ec6ec185274f8"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/run_prototype_ce_pilot_1pct.sh",
+      "bytes": 2702,
+      "sha256": "f73d6276192a5b543bbd4a831bf928a428b9b6e7e4175d9e6a2c28840d6c831c",
+      "same_text_as_local_source": false,
+      "local_source_sha256": "3d3f6fd1d1d69c15663b4a781fbc311241a88efd90147678b8bab81b015567db"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/run_prototype_init_pilot_1pct.sh",
+      "bytes": 2743,
+      "sha256": "3ea6e566413373a9e40fab5403095bc12e20b72d0d1c20faaa03bfbd374d48ad",
+      "same_text_as_local_source": false,
+      "local_source_sha256": "07a74c76071a606e1f938d18c7929fafd853496f3ea810b934c953619c25b70a"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/run_stability_1pct.sh",
+      "bytes": 2765,
+      "sha256": "f9d9801894f226c0a09eed196c2d1a597a34486d407e204868d1fe0de4abd336",
+      "same_text_as_local_source": false,
+      "local_source_sha256": "b9722fd5370a29288b15a54e1ad1a86913d6c8fb6e3fed0a0562421f25e05f48"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/run_strong_baselines_locked.sh",
+      "bytes": 5345,
+      "sha256": "fad6d64ebb1c5bc15d5637b02a4fbe232205af4eff45cc9f652be5cb4ea54d37",
+      "same_text_as_local_source": false,
+      "local_source_sha256": "678b14d5f5951a5effe4a76dc42fe2ecd581f64a699cbf6c1cae96d8f3cde8b5"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/select_dirpa_by_validation.py",
+      "bytes": 2510,
+      "sha256": "1249667efcf0f400f7cba8da267a44723ca7198e1e68249c3377be4017177d54",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "1249667efcf0f400f7cba8da267a44723ca7198e1e68249c3377be4017177d54"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/summarize_estonia_full_confirm.py",
+      "bytes": 9967,
+      "sha256": "bd2a9cde054863c83cc698b66040d51a06b64d90e8f590e8acdf4fe7aa0b03e4",
+      "same_text_as_local_source": false,
+      "local_source_sha256": "352d6600348d049432de78a29d28ee317aa4767ee01a2f0390734f2ef222cb6b"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/summarize_matched_random.py",
+      "bytes": 3917,
+      "sha256": "d7b707c5d22ed19bd6550d94e93852b36c08048892862733fa0336b774b330fc",
+      "same_text_as_local_source": false,
+      "local_source_sha256": "c24452c4beea7a5a44e1b03a1a903a41f13ac429eeb404afed65b70b94fcdce2"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/summarize_stability.py",
+      "bytes": 5232,
+      "sha256": "9189c7c4849767dd76f9bb5c076beebdea285010cf4a54a3361b376b9c7e0283",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "9189c7c4849767dd76f9bb5c076beebdea285010cf4a54a3361b376b9c7e0283"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/summarize_strong_baselines.py",
+      "bytes": 22935,
+      "sha256": "6250f1aeda0307d303a49ef607132e0c973a4d693c63d1f0f549c3715a704b8f",
+      "same_text_as_local_source": false,
+      "local_source_sha256": "db3245be2900e94f84907c4d2423aa07ef6927942a14df07a2802d227faaec3f"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/supplement_portugal_random_forest.py",
+      "bytes": 21744,
+      "sha256": "e7d00e741dfc7e3426d6f293d3676fc98642f1f6d469139644c8817d5975600e",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "e7d00e741dfc7e3426d6f293d3676fc98642f1f6d469139644c8817d5975600e"
+    },
+    {
+      "path": "eurocrops_reliability/scripts/supplement_prior_adjustment.py",
+      "bytes": 23843,
+      "sha256": "a195fa55a746b91e63ef56b884aef25d7f0897007862f10cc16dc0559471696d",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "a195fa55a746b91e63ef56b884aef25d7f0897007862f10cc16dc0559471696d"
+    },
+    {
+      "path": "eurocrops_reliability/src/eurocrops_reliability/__init__.py",
+      "bytes": 94,
+      "sha256": "b61d00bf48c64701f574fecf3266109f8c96091822835b64643938b1c5372f21",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "b61d00bf48c64701f574fecf3266109f8c96091822835b64643938b1c5372f21"
+    },
+    {
+      "path": "eurocrops_reliability/src/eurocrops_reliability/data.py",
+      "bytes": 7171,
+      "sha256": "6ad4856ebbf25268b9f479aeb8ef0e2a04e1e17b8fdf47e20a80149ee2d6ec43",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "6ad4856ebbf25268b9f479aeb8ef0e2a04e1e17b8fdf47e20a80149ee2d6ec43"
+    },
+    {
+      "path": "eurocrops_reliability/src/eurocrops_reliability/diagnostics.py",
+      "bytes": 6517,
+      "sha256": "2f429c9859b351839bdc7924f4377a2bb39c68800a91ec4e8392c3c71798ce73",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "2f429c9859b351839bdc7924f4377a2bb39c68800a91ec4e8392c3c71798ce73"
+    },
+    {
+      "path": "eurocrops_reliability/src/eurocrops_reliability/external_protocol.py",
+      "bytes": 3274,
+      "sha256": "3a4f0daf1f58bb29f0d1591c8d1efa96f4595b71600b1a2deea34721355c94b3",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "3a4f0daf1f58bb29f0d1591c8d1efa96f4595b71600b1a2deea34721355c94b3"
+    },
+    {
+      "path": "eurocrops_reliability/src/eurocrops_reliability/matrix_analysis.py",
+      "bytes": 4498,
+      "sha256": "b2a8c9aa80e9d55ca6129b6f2dd191249262e304421adc506420ba8bc65adb02",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "b2a8c9aa80e9d55ca6129b6f2dd191249262e304421adc506420ba8bc65adb02"
+    },
+    {
+      "path": "eurocrops_reliability/src/eurocrops_reliability/metrics.py",
+      "bytes": 5037,
+      "sha256": "79cc2090be282df39cb5d512623be9b0aa646117a970129338bf7bb7b3006a3c",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "79cc2090be282df39cb5d512623be9b0aa646117a970129338bf7bb7b3006a3c"
+    },
+    {
+      "path": "eurocrops_reliability/src/eurocrops_reliability/model.py",
+      "bytes": 3039,
+      "sha256": "1d2272e4493576704a492797615af7c2545fb7af0c4d2fa1c0131321cebf0553",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "1d2272e4493576704a492797615af7c2545fb7af0c4d2fa1c0131321cebf0553"
+    },
+    {
+      "path": "eurocrops_reliability/src/eurocrops_reliability/packing.py",
+      "bytes": 4904,
+      "sha256": "1b0776f20db9f1241392ad8da0794f17e4b8c0586be1659045832941b9cd7331",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "1b0776f20db9f1241392ad8da0794f17e4b8c0586be1659045832941b9cd7331"
+    },
+    {
+      "path": "eurocrops_reliability/src/eurocrops_reliability/prediction_analysis.py",
+      "bytes": 6006,
+      "sha256": "af84eb8118d9c42c0320c04ea215655a7472de1cbaa474adfe5d17eef9ee1147",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "af84eb8118d9c42c0320c04ea215655a7472de1cbaa474adfe5d17eef9ee1147"
+    },
+    {
+      "path": "eurocrops_reliability/src/eurocrops_reliability/resampling.py",
+      "bytes": 3278,
+      "sha256": "8d2b582b66c69864e0c0617ce22f8db1f3a45765f945c05d08fd8f14643c2a38",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "8d2b582b66c69864e0c0617ce22f8db1f3a45765f945c05d08fd8f14643c2a38"
+    },
+    {
+      "path": "eurocrops_reliability/src/eurocrops_reliability/schema.py",
+      "bytes": 691,
+      "sha256": "f0b79f8f0cf6ead07fe7e00fbb3dd5a4add7af4af7989ecc0c7c65e41e923e01",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "f0b79f8f0cf6ead07fe7e00fbb3dd5a4add7af4af7989ecc0c7c65e41e923e01"
+    },
+    {
+      "path": "eurocrops_reliability/src/eurocrops_reliability/splits.py",
+      "bytes": 17008,
+      "sha256": "f6788ffd6b335f73d79e502758bf3c53a38187008172efa79f4292bd9617ff3c",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "f6788ffd6b335f73d79e502758bf3c53a38187008172efa79f4292bd9617ff3c"
+    },
+    {
+      "path": "eurocrops_reliability/src/eurocrops_reliability/train.py",
+      "bytes": 24840,
+      "sha256": "24d716b987979b7aefc753736daf62371cb1b2d16d06d5d244b405f7a5108426",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "24d716b987979b7aefc753736daf62371cb1b2d16d06d5d244b405f7a5108426"
+    },
+    {
+      "path": "eurocrops_reliability/tests/test_diagnostics.py",
+      "bytes": 1590,
+      "sha256": "cd4897d182cc4fecc913430d03c0cddeb15ccb1c3762f70b21d739927329a46d",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "cd4897d182cc4fecc913430d03c0cddeb15ccb1c3762f70b21d739927329a46d"
+    },
+    {
+      "path": "eurocrops_reliability/tests/test_export_manuscript_source_data.py",
+      "bytes": 8018,
+      "sha256": "9bdbf46388e4aee62d8527171e31c0ced3ad76eb94ccbfa1283d255e9e5553aa",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "9bdbf46388e4aee62d8527171e31c0ced3ad76eb94ccbfa1283d255e9e5553aa"
+    },
+    {
+      "path": "eurocrops_reliability/tests/test_external_protocol.py",
+      "bytes": 1029,
+      "sha256": "97c92bb398e1f0dd5005946da11ea6f83c232205a1388e8b0877db2103605987",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "97c92bb398e1f0dd5005946da11ea6f83c232205a1388e8b0877db2103605987"
+    },
+    {
+      "path": "eurocrops_reliability/tests/test_matrix_analysis.py",
+      "bytes": 1836,
+      "sha256": "60357d149885700f1196478cd1066d3c9d7e1a8f86f7529b941e7586468105b8",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "60357d149885700f1196478cd1066d3c9d7e1a8f86f7529b941e7586468105b8"
+    },
+    {
+      "path": "eurocrops_reliability/tests/test_metrics.py",
+      "bytes": 2144,
+      "sha256": "c5696e9b9033cefda2c04890aac657ebba4fe7b5951d1260c06de23f400e6680",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "c5696e9b9033cefda2c04890aac657ebba4fe7b5951d1260c06de23f400e6680"
+    },
+    {
+      "path": "eurocrops_reliability/tests/test_model.py",
+      "bytes": 623,
+      "sha256": "3279a52613f7721d963f9a9f2fee5488af850a25eee76496200750344c9b8ea1",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "3279a52613f7721d963f9a9f2fee5488af850a25eee76496200750344c9b8ea1"
+    },
+    {
+      "path": "eurocrops_reliability/tests/test_packing.py",
+      "bytes": 1979,
+      "sha256": "f8a806f68bc4b8b366182500ca90869bad2d12a947e2a15909123e0bcf3b7dad",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "f8a806f68bc4b8b366182500ca90869bad2d12a947e2a15909123e0bcf3b7dad"
+    },
+    {
+      "path": "eurocrops_reliability/tests/test_prediction_analysis.py",
+      "bytes": 1542,
+      "sha256": "ac07f70b42aac3b9dfda1d7879eb9f97092feff8bfad53bfbd2e2dd45a05ebe2",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "ac07f70b42aac3b9dfda1d7879eb9f97092feff8bfad53bfbd2e2dd45a05ebe2"
+    },
+    {
+      "path": "eurocrops_reliability/tests/test_render_strong_baseline_manuscript_tables.py",
+      "bytes": 2043,
+      "sha256": "97c3d92f969b27bad860d29fcae3591df41d77f96215fc4a02728e1c778a7218",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "97c3d92f969b27bad860d29fcae3591df41d77f96215fc4a02728e1c778a7218"
+    },
+    {
+      "path": "eurocrops_reliability/tests/test_resampling.py",
+      "bytes": 1300,
+      "sha256": "7fd191ade355a4bbb77de6c948da09ff830f52bccaa9ce78c26c37c4b55cab42",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "7fd191ade355a4bbb77de6c948da09ff830f52bccaa9ce78c26c37c4b55cab42"
+    },
+    {
+      "path": "eurocrops_reliability/tests/test_splits.py",
+      "bytes": 3585,
+      "sha256": "775756e63145fc70ebb92853873f691ddd15a681d482920552c1b4285c3f1a0e",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "775756e63145fc70ebb92853873f691ddd15a681d482920552c1b4285c3f1a0e"
+    },
+    {
+      "path": "eurocrops_reliability/tests/test_strong_baseline_summary.py",
+      "bytes": 6277,
+      "sha256": "9caaf29f76ce6be6348b1ca019a79f787a92e72807e0895c6db3444ee58bf680",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "9caaf29f76ce6be6348b1ca019a79f787a92e72807e0895c6db3444ee58bf680"
+    },
+    {
+      "path": "eurocrops_reliability/tests/test_submission_package_audit.py",
+      "bytes": 4511,
+      "sha256": "518e3b9c64e7ce028ce6d4a172213b1ccc8c98c70200c624fdf2a4165e85ed4d",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "518e3b9c64e7ce028ce6d4a172213b1ccc8c98c70200c624fdf2a4165e85ed4d"
+    },
+    {
+      "path": "eurocrops_reliability/tests/test_supplement_portugal_random_forest.py",
+      "bytes": 5536,
+      "sha256": "9f6ac1b1284b42ffa6912fb755b4f89c812f978d776cbcad873002231ee0801d",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "9f6ac1b1284b42ffa6912fb755b4f89c812f978d776cbcad873002231ee0801d"
+    },
+    {
+      "path": "eurocrops_reliability/tests/test_supplement_prior_adjustment.py",
+      "bytes": 8504,
+      "sha256": "16b7ecab46acd475c60c91f2e19ea6bac7be889384b63513f3948dcfb52cecbf",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "16b7ecab46acd475c60c91f2e19ea6bac7be889384b63513f3948dcfb52cecbf"
+    },
+    {
+      "path": "eurocrops_reliability/tests/test_train.py",
+      "bytes": 5727,
+      "sha256": "b67db5b81e16997c0e417ce8a930c74df4175b39dd8030307f58e69f17ed027f",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "b67db5b81e16997c0e417ce8a930c74df4175b39dd8030307f58e69f17ed027f"
+    },
+    {
+      "path": "LICENSE_PENDING.txt",
+      "bytes": 306,
+      "sha256": "df5ea56271cc860f906f2b9bb32f0ff85cc6dcf0046b7998f7163b3481632087"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4596,
+      "sha256": "9cd8bf6e8305b87ce4b2acdc6928d63bf3d331a283952f586f752827fd675597"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "bytes": 99,
+      "sha256": "fdc5b34ca6502568f91db383d8cf1e4dd89479da06675cd330618575373e156c"
+    },
+    {
+      "path": "scripts/audit_submission_figures.py",
+      "bytes": 7197,
+      "sha256": "55276a4621e479e18e1f1bb03c18f51844e390deb2105021083bac9940ac6260",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "55276a4621e479e18e1f1bb03c18f51844e390deb2105021083bac9940ac6260"
+    },
+    {
+      "path": "scripts/build_rs_figures.py",
+      "bytes": 14953,
+      "sha256": "d206349abaa6287d83c0aaf477b58848d0b9adba6bc3cc95d2e5b5f86b7571ec",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "d206349abaa6287d83c0aaf477b58848d0b9adba6bc3cc95d2e5b5f86b7571ec"
+    },
+    {
+      "path": "scripts/build_submission_figures.py",
+      "bytes": 30195,
+      "sha256": "fda9f64a241710316ceb8fb2a84c58387a504b1f6b40341372f08723a2088339",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "fda9f64a241710316ceb8fb2a84c58387a504b1f6b40341372f08723a2088339"
+    },
+    {
+      "path": "scripts/rs_additional_figures.py",
+      "bytes": 9947,
+      "sha256": "78e1b18b83442724ada294ca5979a927f2be3e806dd5a58b0920bce01c85eb94",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "78e1b18b83442724ada294ca5979a927f2be3e806dd5a58b0920bce01c85eb94"
+    },
+    {
+      "path": "scripts/rs_completeness_assets.py",
+      "bytes": 27658,
+      "sha256": "f281c19656a13311ba925f3bb8d95cd548422cf784f621e01e67e17c5df98809",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "f281c19656a13311ba925f3bb8d95cd548422cf784f621e01e67e17c5df98809"
+    },
+    {
+      "path": "scripts/rs_prediction_figures.py",
+      "bytes": 19236,
+      "sha256": "ee1edab6dd2262b53580b04bea3c7e27db328ab7b8071e448e6cbc92264e8a86",
+      "same_text_as_local_source": true,
+      "local_source_sha256": "ee1edab6dd2262b53580b04bea3c7e27db328ab7b8071e448e6cbc92264e8a86"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.coverage
+htmlcov/
+
+# Credentials and machine-local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+.ssh/
+.codex/
+
+# Downloaded datasets, generated outputs, and model artifacts
+data/
+datasets/
+downloads/
+packed*/
+artifacts/
+generated/
+runs/
+logs/
+checkpoints/
+outputs/
+output/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.joblib
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
